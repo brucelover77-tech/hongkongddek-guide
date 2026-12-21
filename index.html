@@ -414,135 +414,6 @@
     color:var(--acc);
   }
 
-  /* product list (Hema snacks) */
-  .items{
-    list-style:none;
-    margin:12px 0 0;
-    padding:0;
-    border-top:1px dashed var(--line);
-  }
-  .items li{
-    padding:12px 0;
-    border-bottom:1px dashed var(--line-2);
-  }
-  .items li:last-child{border-bottom:none;padding-bottom:0}
-  .item-top{
-    display:flex;
-    align-items:baseline;
-    justify-content:space-between;
-    gap:8px;
-  }
-  .item-no{
-    font-family:var(--num);
-    font-size:12px;
-    letter-spacing:.14em;
-    font-weight:600;
-    color:var(--acc);
-  }
-  .item-amt{
-    font-family:var(--num);
-    font-size:16px;
-    font-weight:600;
-    letter-spacing:.02em;
-    color:var(--ink);
-    font-feature-settings:"tnum";
-  }
-  .items h5{
-    margin:2px 0 0;
-    font-size:15.5px;
-    font-weight:800;
-    letter-spacing:-.025em;
-    line-height:1.35;
-  }
-  .items p{
-    margin:3px 0 0;
-    font-size:13px;
-    line-height:1.6;
-    color:var(--ink-2);
-  }
-  .cn-row{
-    display:flex;
-    flex-wrap:wrap;
-    align-items:center;
-    gap:4px 8px;
-    margin-top:7px;
-  }
-  .cn-text{
-    font-size:15px;
-    font-weight:700;
-    letter-spacing:.01em;
-    line-height:1.45;
-    color:var(--ink);
-    padding:5px 0;
-    overflow-wrap:anywhere;
-    -webkit-user-select:text;
-    user-select:text;
-  }
-  .cn-btn{
-    flex:0 0 auto;
-    min-height:44px;
-    padding:6px 14px;
-    border:1px solid var(--line);
-    border-radius:9px;
-    background:var(--card);
-    color:var(--acc);
-    font-family:var(--read);
-    font-size:12px;
-    font-weight:800;
-    letter-spacing:.02em;
-    cursor:pointer;
-    -webkit-tap-highlight-color:transparent;
-  }
-  .cn-btn:active{background:var(--acc-soft)}
-  .cn-btn.done{background:var(--acc-soft);border-color:var(--acc)}
-  .cn-btn:focus-visible{outline:2px solid var(--acc);outline-offset:2px}
-
-  /* manual copy sheet */
-  .cp-sheet{
-    position:fixed;
-    inset:0;
-    z-index:100;
-    background:rgba(20,18,16,.55);
-    display:flex;
-    align-items:flex-end;
-    justify-content:center;
-  }
-  .cp-card{
-    width:100%;
-    max-width:520px;
-    background:var(--card);
-    border-radius:16px 16px 0 0;
-    padding:18px 16px calc(20px + env(safe-area-inset-bottom));
-    box-shadow:0 -10px 30px rgba(0,0,0,.25);
-  }
-  .cp-card h4{margin:0 0 8px;font-size:15px;font-weight:800;letter-spacing:-.02em}
-  .cp-card textarea{
-    width:100%;
-    min-height:76px;
-    border:1px solid var(--line);
-    border-radius:10px;
-    padding:10px;
-    font-family:var(--read);
-    font-size:16px;
-    line-height:1.5;
-    color:var(--ink);
-    background:var(--paper-2);
-    resize:none;
-  }
-  .cp-card p{margin:8px 0 12px;font-size:12.5px;color:var(--ink-3);line-height:1.55}
-  .cp-card button{
-    width:100%;
-    min-height:44px;
-    border:1px solid var(--line);
-    border-radius:10px;
-    background:var(--paper-2);
-    font-family:var(--read);
-    font-size:14px;
-    font-weight:700;
-    color:var(--ink);
-    cursor:pointer;
-  }
-
   /* timeline */
   .tl{
     list-style:none;
@@ -1184,9 +1055,9 @@
     <!-- ============ 03 BEIJING ============ -->
     <section class="panel p-beijing" id="beijing" role="tabpanel" aria-labelledby="tab-beijing" hidden>
       <div class="p-head">
-        <p class="eyebrow">03 · Beijing · 北京 맛집 · 미술관 · 팝업 · 마트</p>
-        <h2>직접 가 본 베이징 네 곳</h2>
-        <p>네 곳 모두 제가 직접 가서 먹고, 사고, 걸어 보고, 구경한 곳입니다. 가격과 운영시간은 2026년 12월 확인 기준이에요.</p>
+        <p class="eyebrow">03 · Beijing · 北京 맛집 · 미술관 · 팝업</p>
+        <h2>직접 가 본 베이징 세 곳</h2>
+        <p>세 곳 모두 제가 직접 가서 먹고, 걸어 보고, 구경한 곳입니다. 가격과 운영시간은 2026년 12월 확인 기준이에요.</p>
       </div>
 
       <div class="sec-title"><span class="n">01</span><h3>🥟 동방교자왕 东方饺子王</h3></div>
@@ -1243,51 +1114,7 @@
         <p class="note">입장료와 굿즈 가격은 현장 안내가 확실하지 않아 적지 않았어요. 블라인드박스는 진열대에 ¥59 표기가 보였습니다.</p>
       </article>
 
-      <div class="sec-title"><span class="n">04</span><h3>🛒 허마선생 건강간식 추천템 4가지 (2탄)</h3></div>
-      <article class="place">
-        <div class="place-top">
-          <div>
-            <p class="kicker">허마선생 · 盒马鲜生</p>
-            <h4>요즘 자꾸 집어 오는 간식 네 가지</h4>
-          </div>
-          <div class="tag-price"><b>¥5.9~8.9</b><span>가격 있는 3종</span></div>
-        </div>
-        <p class="note">허마선생에서 요즘 자꾸 집어 오는 간식 4가지예요. 중국어 이름을 길게 눌러 복사하거나 옆의 복사 버튼을 눌러서, 그대로 허마선생에서 검색하면 돼요.</p>
-        <ol class="items">
-          <li>
-            <div class="item-top"><span class="item-no">01</span><span class="item-amt">90g</span></div>
-            <h5>오어밀크 무가당 캐러멜 그릭요거트</h5>
-            <p>뒤집어도 안 떨어질 만큼 꾸덕하고 고소해요.</p>
-            <div class="cn-row"><span class="cn-text" lang="zh-CN">吾岛 美拉德 无蔗糖</span><button class="cn-btn" type="button" data-copy="吾岛 美拉德 无蔗糖" aria-label="吾岛 美拉德 无蔗糖 복사">복사</button></div>
-          </li>
-          <li>
-            <div class="item-top"><span class="item-no">02</span><span class="item-amt">¥6.9</span></div>
-            <h5>여주 분해차</h5>
-            <p>무당이라 식후에 부담 없이 마시기 좋아요.</p>
-            <div class="cn-row"><span class="cn-text" lang="zh-CN">爱之味 分解茶</span><button class="cn-btn" type="button" data-copy="爱之味 分解茶" aria-label="爱之味 分解茶 복사">복사</button></div>
-          </li>
-          <li>
-            <div class="item-top"><span class="item-no">03</span><span class="item-amt">¥8.9 · 300ml</span></div>
-            <h5>허마 푸룬 주스</h5>
-            <p>달콤하고 진해요. 마시면 신호 빨리 오는 편이에요.</p>
-            <div class="cn-row"><span class="cn-text" lang="zh-CN">盒马 益生元西梅饮</span><button class="cn-btn" type="button" data-copy="盒马 益生元西梅饮" aria-label="盒马 益生元西梅饮 복사">복사</button></div>
-          </li>
-          <li>
-            <div class="item-top"><span class="item-no">04</span><span class="item-amt">¥5.9 · 45g</span></div>
-            <h5>허마 흑임자 프로틴 쉐이크</h5>
-            <p>186kcal · 단백질 19.3g. 흔들면 끝이라 한 끼로 편해요.</p>
-            <div class="cn-row"><span class="cn-text" lang="zh-CN">盒马 香醇芝麻高蛋白奶昔</span><button class="cn-btn" type="button" data-copy="盒马 香醇芝麻高蛋白奶昔" aria-label="盒马 香醇芝麻高蛋白奶昔 복사">복사</button></div>
-          </li>
-        </ol>
-        <ul class="chips">
-          <li>꾸덕한 그릭요거트</li>
-          <li>무당 분해차</li>
-          <li>푸룬 주스</li>
-          <li>단백질 19.3g</li>
-        </ul>
-      </article>
-
-      <div class="tip"><b>한 줄 정리</b> — 가볍고 싸게 하얼빈 생각이 나면 동방교자왕, 반나절 코스는 무무미술관, 연말엔 스펀지밥 팝업이 1월 8일까지예요. 허마선생에서 간식 고를 땐 건강간식 2탄 4가지도 함께 담아 보세요.</div>
+      <div class="tip"><b>한 줄 정리</b> — 가볍고 싸게 하얼빈 생각이 나면 동방교자왕, 반나절 코스는 무무미술관, 연말엔 스펀지밥 팝업이 1월 8일까지예요.</div>
     </section>
 
   </main>
@@ -1298,15 +1125,6 @@
     <p>사진과 경험은 모두 직접 다녀온 기록입니다.</p>
   </footer>
 
-</div>
-
-<div class="cp-sheet" id="cp-sheet" hidden>
-  <div class="cp-card" role="dialog" aria-modal="true" aria-labelledby="cp-sheet-title">
-    <h4 id="cp-sheet-title">중국어 이름 직접 복사</h4>
-    <textarea id="cp-sheet-text" readonly rows="2"></textarea>
-    <p>위 글자를 길게 눌러 <b>복사</b>를 누른 뒤, 허마선생 검색창에 붙여 넣으세요.</p>
-    <button type="button" id="cp-sheet-close">닫기</button>
-  </div>
 </div>
 
 <script>
@@ -1371,76 +1189,6 @@
   } else {
     show('study');
   }
-
-  var cnButtons = Array.prototype.slice.call(document.querySelectorAll('.cn-btn'));
-  var sheet = document.getElementById('cp-sheet');
-  var sheetText = document.getElementById('cp-sheet-text');
-  var sheetClose = document.getElementById('cp-sheet-close');
-  var lastBtn = null;
-  var doneTimer = null;
-
-  function markDone(btn) {
-    btn.textContent = '복사됨 ✓';
-    btn.classList.add('done');
-    clearTimeout(doneTimer);
-    doneTimer = setTimeout(function () {
-      btn.textContent = '복사';
-      btn.classList.remove('done');
-    }, 1600);
-  }
-
-  function legacyCopy(text) {
-    var ta = document.createElement('textarea');
-    ta.value = text;
-    ta.setAttribute('readonly', '');
-    ta.style.position = 'fixed';
-    ta.style.top = '0';
-    ta.style.left = '0';
-    ta.style.width = '1px';
-    ta.style.height = '1px';
-    ta.style.fontSize = '16px';
-    ta.style.opacity = '0';
-    document.body.appendChild(ta);
-    var ok = false;
-    try {
-      ta.focus();
-      ta.select();
-      ta.setSelectionRange(0, text.length);
-      ok = document.execCommand('copy');
-    } catch (e) { ok = false; }
-    document.body.removeChild(ta);
-    return ok;
-  }
-
-  function openSheet(text, btn) {
-    lastBtn = btn || null;
-    sheetText.value = text;
-    sheet.hidden = false;
-    setTimeout(function () {
-      sheetText.focus();
-      sheetText.select();
-      try { sheetText.setSelectionRange(0, text.length); } catch (e) {}
-    }, 30);
-  }
-
-  function closeSheet() {
-    sheet.hidden = true;
-    if (lastBtn && lastBtn.focus) { lastBtn.focus(); }
-  }
-
-  cnButtons.forEach(function (btn) {
-    btn.addEventListener('click', function () {
-      var text = btn.getAttribute('data-copy') || '';
-      if (!text) { return; }
-      if (legacyCopy(text)) { markDone(btn); return; }
-      openSheet(text, btn);
-    });
-  });
-  if (sheetClose) { sheetClose.addEventListener('click', closeSheet); }
-  if (sheet) { sheet.addEventListener('click', function (ev) { if (ev.target === sheet) { closeSheet(); } }); }
-  document.addEventListener('keydown', function (ev) {
-    if (ev.key === 'Escape' && sheet && !sheet.hidden) { closeSheet(); }
-  });
 })();
 </script>
 </body>
